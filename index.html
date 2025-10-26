@@ -1,0 +1,1215 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hotel Turimar</title>
+  
+  <meta name="description" content="Hotel Turimar - O seu refúgio de negócios com excelência, conforto e sofisticação. Quartos executivos, suítes e serviços de qualidade." />
+  <meta name="author" content="Hotel Turimar" />
+  <meta property="og:title" content="Hotel Turimar" />
+  <meta property="og:description" content="Hotel Turimar - O seu refúgio de negócios com excelência, conforto e sofisticação." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="img/logotipos/logo.png" />
+  
+  <link rel="apple-touch-icon" sizes="180x180" href="img/favicoins/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicoins/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="img/favicoins/favicon-16x16.png">
+<link rel="manifest" href="img/favicoins/site.webmanifest">
+  <link rel="canonical" href="https://turimarhotel.ao/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              DEFAULT: '#FF6B35',
+              dark: '#E85A28',
+              light: '#FF8A5B',
+            },
+            dark: {
+              DEFAULT: '#1A1A1A',
+              light: '#2D2D2D',
+            },
+            light: {
+              DEFAULT: '#F5F5F5',
+              gray: '#E0E0E0',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            serif: ['Playfair Display', 'Georgia', 'serif'],
+          },
+          animation: {
+            'fade-in': 'fadeIn 0.6s ease-out forwards',
+            'slide-up': 'slideUp 0.6s ease-out forwards',
+            'pulse-soft': 'pulseSoft 2s ease-in-out infinite',
+          },
+          keyframes: {
+            fadeIn: {
+              '0%': { opacity: '0' },
+              '100%': { opacity: '1' },
+            },
+            slideUp: {
+              '0%': { transform: 'translateY(20px)', opacity: '0' },
+              '100%': { transform: 'translateY(0)', opacity: '1' },
+            },
+            pulseSoft: {
+              '0%, 100%': { transform: 'scale(1)' },
+              '50%': { transform: 'scale(1.05)' },
+            },
+          },
+        },
+      },
+    }
+  </script>
+  
+  <style type="text/tailwindcss">
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap');
+    
+
+    @layer base {
+      body {
+        @apply font-sans antialiased;
+      }
+      
+      h1, h2, h3, h4, h5, h6 {
+        @apply font-serif;
+      }
+    }
+
+    @layer utilities {
+      .glass-effect {
+        @apply bg-white/10 backdrop-blur-md border border-white/20;
+      }
+      
+      .shadow-soft {
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      }
+      
+      .shadow-hover {
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+      }
+      
+      .gradient-overlay {
+        background: linear-gradient(135deg, rgba(255, 107, 53, 0.1) 0%, rgba(26, 26, 26, 0.3) 100%);
+      }
+    }
+  </style>
+  
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Hotel",
+      "name": "Hotel Turimar",
+      "url": "https://turimarhotel.ao",
+      "description": " O seu refúgio de negócios com excelência, conforto e sofisticação. Quartos executivos, suítes e serviços de qualidade.",
+      "telephone": "+244945566075",
+      "address": {
+         "@type": "streetAddress": "MG4X+JF Lobito, Angola ,Avenida da Independência, Lobito, Angola",
+  "addressLocality": "Benguela",
+  "addressCountry": "AO"
+      }
+  
+    },
+"geo": {
+  "@type": "GeoCoordinates",
+  "latitude": -12.343422113598372,
+  "longitude": 13.548674027285495
+}
+  </script>
+</head>
+<body class="bg-white text-dark">
+  
+  <!-- Header / Navbar -->
+  <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+    <nav class="container mx-auto px-4 py-4 flex items-center justify-between">
+      <!-- Logo -->
+      <a href="#home" class="flex items-center gap-3">
+        <img src="img/Logotipos/Logo.png" alt="Turimar Logo" class="w-12 h-12">
+        <span class="text-2xl font-serif font-bold text-white">Turimar</span>
+      </a>
+      
+      <!-- Desktop Menu -->
+      <ul class="hidden lg:flex items-center gap-8 text-white font-medium">
+        <li><a href="#home" class="hover:text-primary transition-colors">Home</a></li>
+        <li><a href="#sobre" class="hover:text-primary transition-colors">Sobre Nós</a></li>
+        <li><a href="#quartos" class="hover:text-primary transition-colors">Quartos & Suítes</a></li>
+        <li class="relative group">
+          <button class="flex items-center gap-1 hover:text-primary transition-colors">
+            Comodidades
+            <svg class="w-4 h-4 transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+          <ul class="absolute top-full left-0 mt-2 w-56 glass-effect rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 overflow-hidden">
+            <li><a href="#restaurante" class="block px-6 py-3 hover:bg-primary/20 transition-colors">Restaurante/Bar</a></li>
+            <li><a href="#reunioes" class="block px-6 py-3 hover:bg-primary/20 transition-colors">Sala de Reuniões</a></li>
+          </ul>
+        </li>
+        <li><a href="#galeria" class="hover:text-primary transition-colors">Galeria</a></li>
+        <li><a href="#contacto" class="hover:text-primary transition-colors">Contacto</a></li>
+      </ul>
+      
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" class="lg:hidden text-white p-2">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+    </nav>
+    
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="lg:hidden hidden glass-effect">
+      <ul class="container mx-auto px-4 py-6 space-y-4 text-white font-medium">
+        <li><a href="#home" class="block hover:text-primary transition-colors">Home</a></li>
+        <li><a href="#sobre" class="block hover:text-primary transition-colors">Sobre Nós</a></li>
+        <li><a href="#quartos" class="block hover:text-primary transition-colors">Quartos & Suítes</a></li>
+        <li>
+          <button id="mobile-comodidades-btn" class="flex items-center gap-1 hover:text-primary transition-colors w-full">
+            Comodidades
+            <svg class="w-4 h-4 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+          <ul id="mobile-comodidades-menu" class="hidden ml-4 mt-2 space-y-2">
+            <li><a href="#restaurante" class="block hover:text-primary transition-colors">Restaurante/Bar</a></li>
+            <li><a href="#reunioes" class="block hover:text-primary transition-colors">Sala de Reuniões</a></li>
+          </ul>
+        </li>
+        <li><a href="#galeria" class="block hover:text-primary transition-colors">Galeria</a></li>
+        <li><a href="#contacto" class="block hover:text-primary transition-colors">Contacto</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <img src="img/galeria/hotel.jpg" alt="Hotel Turimar" class="w-full h-full object-cover">
+      <div class="absolute inset-0 bg-gradient-to-br from-dark/70 via-dark/50 to-primary/30"></div>
+    </div>
+    
+    <div class="container mx-auto px-4 z-10 text-center text-white">
+      <h1 class="text-5xl md:text-7xl font-bold mb-6 opacity-0 animate-fade-in">Bem-vindo</h1>
+      <p class="text-xl md:text-2xl mb-12 max-w-3xl mx-auto opacity-0 animate-slide-up [animation-delay:0.2s]">Sinta-se acomodado e recebido no nosso Hotel</p>
+      <button id="btn-reservar-hero" class="bg-primary hover:bg-primary-dark text-white font-semibold px-10 py-4 rounded-full shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300 opacity-0 animate-slide-up [animation-delay:0.4s]">
+        Reservar Agora
+      </button>
+    </div>
+    
+    <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+      <a href="#sobre">
+        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+        </svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- Sobre Nós Section -->
+  <section id="sobre" class="py-20 bg-light">
+    <div class="container mx-auto px-4">
+      <h2 class="text-4xl md:text-5xl font-bold text-center mb-6 text-dark">Sobre Nós</h2>
+      <div class="w-20 h-1 bg-primary mx-auto mb-12"></div>
+      
+      <div class="max-w-4xl mx-auto text-center">
+        <p class="text-lg text-gray-700 leading-relaxed mb-6">
+          O <strong>Hotel Turimar</strong> Mais do que um lugar para se hospedar, o Hotel Turimar é um refúgio de conforto e excelência.
+Localizado no coração da cidade, oferece uma experiência que combina hospitalidade genuína, elegância e atenção a cada detalhe.
+Aqui, cada ambiente foi cuidadosamente projetado para transmitir tranquilidade, bem-estar e praticidade — seja para quem viaja a negócios ou busca momentos de descanso.
+
+O Turimar representa a união entre serviço de qualidade e tradição em hospitalidade, criando um espaço onde cada estadia se transforma em uma experiência única.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quartos & Suítes Section -->
+  <section id="quartos" class="py-20 bg-white">
+    <div class="container mx-auto px-4">
+      <h2 class="text-4xl md:text-5xl font-bold text-center mb-6 text-dark">Quartos & Suítes</h2>
+      <div class="w-20 h-1 bg-primary mx-auto mb-12"></div>
+      
+      <div class="relative max-w-6xl mx-auto">
+        <!-- Carousel Container -->
+        <div id="rooms-carousel" class="overflow-hidden">
+          <div id="rooms-track" class="flex transition-transform duration-500 ease-out">
+            <!-- Room Cards will be injected by JS -->
+          </div>
+        </div>
+        
+        <!-- Navigation Arrows -->
+        <button id="rooms-prev" class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-4 bg-white/90 hover:bg-white p-3 rounded-full shadow-lg hover:shadow-xl transition-all z-10">
+          <svg class="w-6 h-6 text-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+          </svg>
+        </button>
+        <button id="rooms-next" class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-4 bg-white/90 hover:bg-white p-3 rounded-full shadow-lg hover:shadow-xl transition-all z-10">
+          <svg class="w-6 h-6 text-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Comodidades Section -->
+  <section id="comodidades" class="py-20 bg-light">
+    <div class="container mx-auto px-4">
+      <h2 class="text-4xl md:text-5xl font-bold text-center mb-6 text-dark">Comodidades</h2>
+      <div class="w-20 h-1 bg-primary mx-auto mb-16"></div>
+      
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
+        <!-- Restaurante -->
+        <div id="restaurante" class="bg-white rounded-2xl shadow-soft overflow-hidden">
+          <div class="relative h-64 overflow-hidden">
+            <div class="restaurant-carousel w-full h-full"></div>
+          </div>
+          <div class="p-8">
+            <h3 class="text-2xl font-bold mb-4 text-dark">Restaurante & Bar</h3>
+            <p class="text-gray-600 leading-relaxed">
+              Desfrute de uma experiência gastronómica excecional no nosso restaurante, onde a culinária internacional se encontra com sabores locais. O nosso bar oferece uma seleção de bebidas em um ambiente sofisticado e acolhedor.
+            </p>
+          </div>
+        </div>
+        
+        <!-- Sala de Reuniões -->
+        <div id="reunioes" class="bg-white rounded-2xl shadow-soft overflow-hidden">
+          <div class="relative h-64">
+            <img src="img/r&a/ra.jpg" alt="Sala de Reuniões" class="w-full h-full object-cover">
+          </div>
+          <div class="p-8">
+            <h3 class="text-2xl font-bold mb-4 text-dark">Sala de Reuniões</h3>
+            <p class="text-gray-600 leading-relaxed mb-4">
+              No Turimar Business Hotel, oferecemos um ambiente corporativo que une sofisticação, tecnologia e conforto, ideal para transformar suas reuniões em experiências produtivas e memoráveis. Disponibilizamos duas salas de reuniões modernas, cada uma com capacidade para até 10 pessoas, desenhadas para atender às demandas dos negócios contemporâneos com total eficiência.
+            </p>
+            <ul class="space-y-2 text-gray-600">
+              <li class="flex items-center gap-2">
+                <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                </svg>
+                Capacidade até 10 pessoas                
+              </li>
+            </ul>
+          </div>
+        </div>
+        
+        <!-- Auditório -->
+        <div class="bg-white rounded-2xl shadow-soft overflow-hidden">
+          <div class="relative h-64">
+            <img src="img/r&a/audi.jpg" alt="Auditório" class="w-full h-full object-cover">
+          </div>
+          <div class="p-8">
+            <h3 class="text-2xl font-bold mb-4 text-dark">Auditório</h3>
+            <p class="text-gray-600 leading-relaxed mb-4">
+              Descubra o ambiente perfeito para seus eventos corporativos, palestras e lançamentos no Auditório do Turimar Business Hotel. Com capacidade para acomodar até 30 pessoas, este espaço foi cuidadosamente projetado para oferecer o máximo em tecnologia e conforto, transformando cada apresentação em uma experiência única e impactante.
+            </p>
+            <ul class="space-y-2 text-gray-600">
+              <li class="flex items-center gap-2">
+                <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                </svg>
+                Capacidade até 30 pessoas.
+          </div>
+        </div>
+        
+        <!-- Outros serviços -->
+        <div class="bg-white rounded-2xl shadow-soft overflow-hidden">
+          <div class="relative h-64">
+            <img src="img/Logotipos/isotipo.png" alt="Outros Serviços" class="w-full h-full object-cover">
+          </div>
+          <div class="p-8">
+            <h3 class="text-2xl font-bold mb-4 text-dark">Outros Serviços</h3>
+            <ul class="space-y-3 text-gray-600">
+              <li class="flex items-center gap-2">
+                <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                </svg>
+                Wi-Fi
+              </li>
+              <li class="flex items-center gap-2">
+                <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                </svg>
+                Serviço de quarto 24h
+              </li>
+              <li class="flex items-center gap-2">
+                <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                </svg>
+                Estacionamento
+              </li>
+              <li class="flex items-center gap-2">
+                <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                </svg>
+                Lavandaria e limpeza a seco
+              </li>
+              <li class="flex items-center gap-2">
+                <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                </svg>
+                assistência 24h
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galeria Section -->
+  <section id="galeria" class="py-20 bg-white">
+    <div class="container mx-auto px-4">
+      <h2 class="text-4xl md:text-5xl font-bold text-center mb-6 text-dark">Galeria</h2>
+      <div class="w-20 h-1 bg-primary mx-auto mb-12"></div>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+        <div class="gallery-item relative overflow-hidden rounded-xl shadow-soft cursor-pointer group">
+          <img src="img/galeria/chefe.jpg" alt="" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110">
+          <div class="absolute inset-0 bg-dark/0 group-hover:bg-dark/40 transition-all duration-300 flex items-center justify-center">
+            <svg class="w-12 h-12 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"></path>
+            </svg>
+          </div>
+        </div>
+        
+        <div class="gallery-item relative overflow-hidden rounded-xl shadow-soft cursor-pointer group">
+          <img src="img/galeria/cliente.jpg" alt="" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110">
+          <div class="absolute inset-0 bg-dark/0 group-hover:bg-dark/40 transition-all duration-300 flex items-center justify-center">
+            <svg class="w-12 h-12 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"></path>
+            </svg>
+          </div>
+        </div>
+        
+        <div class="gallery-item relative overflow-hidden rounded-xl shadow-soft cursor-pointer group">
+          <img src="img/galeria/reserva.jpg" alt="" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110">
+          <div class="absolute inset-0 bg-dark/0 group-hover:bg-dark/40 transition-all duration-300 flex items-center justify-center">
+            <svg class="w-12 h-12 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"></path>
+            </svg>
+          </div>
+        </div>
+        
+        <div class="gallery-item relative overflow-hidden rounded-xl shadow-soft cursor-pointer group">
+          <img src="img/galeria/prato 4.jpg" alt="" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110">
+          <div class="absolute inset-0 bg-dark/0 group-hover:bg-dark/40 transition-all duration-300 flex items-center justify-center">
+            <svg class="w-12 h-12 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"></path>
+            </svg>
+          </div>
+        </div>
+        
+        <div class="gallery-item relative overflow-hidden rounded-xl shadow-soft cursor-pointer group">
+          <img src="img/galeria/equipe.jpg" alt="" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110">
+          <div class="absolute inset-0 bg-dark/0 group-hover:bg-dark/40 transition-all duration-300 flex items-center justify-center">
+            <svg class="w-12 h-12 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"></path>
+            </svg>
+          </div>
+        </div>
+        
+        <div class="gallery-item relative overflow-hidden rounded-xl shadow-soft cursor-pointer group">
+          <img src="img/galeria/prato 7.jpg" alt="" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110">
+          <div class="absolute inset-0 bg-dark/0 group-hover:bg-dark/40 transition-all duration-300 flex items-center justify-center">
+            <svg class="w-12 h-12 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"></path>
+            </svg>
+          </div>
+        </div>
+        
+        <div class="gallery-item relative overflow-hidden rounded-xl shadow-soft cursor-pointer group">
+          <img src="img/galeria/prato 1.jpg" alt="" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110">
+          <div class="absolute inset-0 bg-dark/0 group-hover:bg-dark/40 transition-all duration-300 flex items-center justify-center">
+            <svg class="w-12 h-12 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"></path>
+            </svg>
+          </div>
+        </div>
+        
+        <div class="gallery-item relative overflow-hidden rounded-xl shadow-soft cursor-pointer group">
+          <img src="img/galeria/prato 2.jpg" alt="" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110">
+          <div class="absolute inset-0 bg-dark/0 group-hover:bg-dark/40 transition-all duration-300 flex items-center justify-center">
+            <svg class="w-12 h-12 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"></path>
+            </svg>
+          </div>
+        </div>
+        
+        <div class="gallery-item relative overflow-hidden rounded-xl shadow-soft cursor-pointer group">
+          <img src="img/galeria/recepção.jpg" alt="" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110">
+          <div class="absolute inset-0 bg-dark/0 group-hover:bg-dark/40 transition-all duration-300 flex items-center justify-center">
+            <svg class="w-12 h-12 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"></path>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto Section -->
+  <section id="contacto" class="py-20 bg-light">
+    <div class="container mx-auto px-4">
+      <h2 class="text-4xl md:text-5xl font-bold text-center mb-6 text-dark">Contacto</h2>
+      <div class="w-20 h-1 bg-primary mx-auto mb-12"></div>
+      
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
+        <!-- Contact Form -->
+        <div class="bg-white rounded-2xl shadow-soft p-8">
+          <h3 class="text-2xl font-bold mb-6 text-dark">Envie-nos uma Mensagem</h3>
+          <form id="contact-form" class="space-y-4">
+            <div>
+              <label for="contact-name" class="block text-sm font-medium text-gray-700 mb-2">Nome ou Empresa</label>
+              <input id="contact-name" name="nome-ou-empresa" type="text" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all">
+            </div>
+            
+            <div>
+              <label for="contact-email" class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+              <input id="contact-email" name="email" type="email" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all">
+            </div>
+            
+            <div>
+              <label for="contact-phone" class="block text-sm font-medium text-gray-700 mb-2">Telefone</label>
+              <input id="contact-phone" name="telefone" type="tel" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all">
+            </div>
+            
+            <div>
+              <label for="contact-category" class="block text-sm font-medium text-gray-700 mb-2">Categoria</label>
+              <select id="contact-category" name="categoria" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all">
+                <option value="">Selecione...</option>
+                <option value="reclamacoes">Reclamações</option>
+                <option value="duvidas">Dúvidas</option>
+                <option value="reserva">Questões de Reserva</option>
+                <option value="outros">Outros Assuntos</option>
+              </select>
+            </div>
+            
+            <div>
+              <label for="contact-message" class="block text-sm font-medium text-gray-700 mb-2">Mensagem</label>
+              <textarea id="contact-message" name="mensagem" required rows="4" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all resize-none"></textarea>
+            </div>
+            
+            <button type="submit" class="w-full bg-primary hover:bg-primary-dark text-white font-semibold py-3 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300">
+              Enviar Mensagem
+            </button>
+          </form>
+          
+          <div class="mt-8 pt-8 border-t border-gray-200">
+            <h4 class="font-bold text-dark mb-4">Siga-nos nas Redes Sociais</h4>
+            <div class="flex gap-4">
+              <a href="https://www.facebook.com/turimarhotel/" class="w-10 h-10 bg-primary/10 hover:bg-primary rounded-full flex items-center justify-center transition-colors group">
+                <svg class="w-5 h-5 text-primary group-hover:text-white" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                </svg>
+              </a>
+              <a href="https://www.instagram.com/turimar_business_hotel/" class="w-10 h-10 bg-primary/10 hover:bg-primary rounded-full flex items-center justify-center transition-colors group">
+                <svg class="w-5 h-5 text-primary group-hover:text-white" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Contact Info & Map -->
+        <div class="space-y-6">
+          <div class="bg-white rounded-2xl shadow-soft p-8">
+            <h3 class="text-2xl font-bold mb-6 text-dark">Informações de Contacto</h3>
+            <div class="space-y-4">
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                  <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-dark">Telefone</h4>
+                  <p class="text-gray-600">+244 945 566 075</p>
+                </div>
+              </div>
+              
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                  <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-dark">Email</h4>
+                  <p class="text-gray-600">geral@turimarhotel.com</p>
+                </div>
+              </div>
+              
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                  <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-dark">Localização</h4>
+                  <p class="text-gray-600">Lobito, Benguela, Angola</p>
+                </div>
+              </div>
+              
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                  <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 8h10M7 12h4m1 8l-4-4H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-3l-4 4z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-dark">Fax</h4>
+                  <p class="text-gray-600">+244 272 221 027</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Google Maps -->
+          <div class="bg-white rounded-2xl shadow-soft overflow-hidden h-80">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d249422.78221642747!2d13.621935!3d-12.367455000000001!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1bb1d636c247acf9%3A0xe7bcf3141c67afec!2sHotel%20Turimar!5e0!3m2!1spt-PT!2sus!4v1761335410474!5m2!1spt-PT!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" 
+              width="100%" 
+              height="100%" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white py-12">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+        <!-- Logo & About -->
+        <div>
+          <a href="#home" class="flex items-center gap-3 mb-4">
+            <img src="img/Logotipos/Logo.png" alt="Turimar Logo" class="w-12 h-12">
+            <span class="text-2xl font-serif font-bold">Turimar</span>
+          </a>
+          <p class="text-gray-400 text-sm leading-relaxed">
+            O seu refúgio de negócios com excelência, conforto e sofisticação no Lobito.
+          </p>
+        </div>
+        
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-bold text-lg mb-4">Links Rápidos</h4>
+          <ul class="space-y-2 text-gray-400">
+            <li><a href="#home" class="hover:text-primary transition-colors">Home</a></li>
+            <li><a href="#sobre" class="hover:text-primary transition-colors">Sobre Nós</a></li>
+            <li><a href="#quartos" class="hover:text-primary transition-colors">Quartos & Suítes</a></li>
+            <li><a href="#galeria" class="hover:text-primary transition-colors">Galeria</a></li>
+            <li><a href="#contacto" class="hover:text-primary transition-colors">Contacto</a></li>
+          </ul>
+        </div>
+        
+        <!-- Contact Info -->
+        <div>
+          <h4 class="font-bold text-lg mb-4">Contacte-nos</h4>
+          <ul class="space-y-2 text-gray-400 text-sm">
+            <li>+244 945 566 075</li>
+            <li>geral@turimarhotel.com</li>
+            <li>Lobito, Benguela, Angola</li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="border-t border-gray-800 pt-8 text-center text-gray-400 text-sm">
+        <p>©2025 | Turimar Business Hotel. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modals -->
+  <!-- Reservation Modal -->
+  <div id="reservation-modal" class="fixed inset-0 bg-black/50 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
+    <div class="bg-white rounded-2xl shadow-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto animate-fade-in">
+      <div class="sticky top-0 bg-white border-b border-gray-200 p-6 flex items-center justify-between rounded-t-2xl">
+        <h3 class="text-2xl font-bold text-dark">Reservar Estadia</h3>
+        <button id="close-reservation-modal" class="text-gray-400 hover:text-dark transition-colors">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      
+      <form id="reservation-form" class="p-6 space-y-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-2">Nome ou Empresa</label>
+            <input name="nome" type="text" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all">
+          </div>
+          
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+            <input name="email" type="email" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all">
+          </div>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-2">Telefone/WhatsApp</label>
+            <input name="telefone" type="tel" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all">
+          </div>
+          
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-2">Nacionalidade</label>
+            <input name="nacionalidade" type="text" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all">
+          </div>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-2">Data de Check-in</label>
+            <input name="check-in" type="date" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all">
+          </div>
+          
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-2">Número de Noites</label>
+            <input name="noites" type="number" min="1" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all">
+          </div>
+        </div>
+        
+        <div class="grid grid-cols-3 gap-4">
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-2">Adultos</label>
+            <input name="adultos" type="number" min="1" value="1" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all">
+          </div>
+          
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-2">Crianças</label>
+            <input name="crianças" type="number" min="0" value="0" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all">
+          </div>
+          
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-2">Adolescentes</label>
+            <input name="adolescentes" type="number" min="0" value="0" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all">
+          </div>
+        </div>
+        
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-2">Serviços Adicionais</label>
+          <div class="space-y-2">
+            <label class="flex items-center gap-2">
+              <input name="servicos" type="checkbox" value="Transfers" class="w-4 h-4 text-primary rounded border-gray-300 focus:ring-primary">
+              <span class="text-gray-700">Transfers</span>
+            </label>
+            <label class="flex items-center gap-2">
+              <input name="servicos" type="checkbox" value="Sala de Reuniões" class="w-4 h-4 text-primary rounded border-gray-300 focus:ring-primary">
+              <span class="text-gray-700">Sala de Reuniões</span>
+            </label>
+            <label class="flex items-center gap-2">
+              <input name="servicos" type="checkbox" value="Tour" class="w-4 h-4 text-primary rounded border-gray-300 focus:ring-primary">
+              <span class="text-gray-700">Tour</span>
+            </label>
+          </div>
+        </div>
+        
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-2">Opções Gourmet</label>
+          <div class="space-y-2">
+            <label class="flex items-center gap-2">
+              <input name="gourmet" type="checkbox" value="Pequeno-almoço" class="w-4 h-4 text-primary rounded border-gray-300 focus:ring-primary">
+              <span class="text-gray-700">Pequeno-almoço</span>
+            </label>
+            <label class="flex items-center gap-2">
+              <input name="gourmet" type="checkbox" value="Almoço" class="w-4 h-4 text-primary rounded border-gray-300 focus:ring-primary">
+              <span class="text-gray-700">Almoço</span>
+            </label>
+            <label class="flex items-center gap-2">
+              <input name="gourmet" type="checkbox" value="Jantar" class="w-4 h-4 text-primary rounded border-gray-300 focus:ring-primary">
+              <span class="text-gray-700">Jantar</span>
+            </label>
+          </div>
+        </div>
+        
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-2">Informações Adicionais</label>
+          <textarea name="info" rows="3" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all resize-none"></textarea>
+        </div>
+        
+        <button type="submit" class="w-full bg-primary hover:bg-primary-dark text-white font-semibold py-3 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300">
+          Enviar Reserva
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Room Details Modal -->
+  <div id="room-modal" class="fixed inset-0 bg-black/50 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
+    <div class="bg-white rounded-2xl shadow-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto animate-fade-in">
+      <div class="sticky top-0 bg-white border-b border-gray-200 p-6 flex items-center justify-between rounded-t-2xl">
+        <h3 id="room-modal-title" class="text-2xl font-bold text-dark"></h3>
+        <button id="close-room-modal" class="text-gray-400 hover:text-dark transition-colors">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      
+      <div id="room-modal-content" class="p-6"></div>
+    </div>
+  </div>
+
+  <!-- Gallery Modal -->
+  <div id="gallery-modal" class="fixed inset-0 bg-black/90 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
+    <button id="close-gallery-modal" class="absolute top-4 right-4 text-white hover:text-primary transition-colors z-10">
+      <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+      </svg>
+    </button>
+    
+    <div class="max-w-5xl w-full animate-fade-in">
+      <img id="gallery-modal-image" src="" alt="" class="w-full h-auto rounded-lg shadow-2xl max-h-[90vh]">
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Rooms Data
+      const rooms = [
+        {
+          id: 1,
+          name: 'Quarto Executivo',
+          price: '127.000 Kz/dia',
+          capacity: '2 pax',
+          image: 'img/quartos/executivo 2.jpg',
+          allImages: [
+            'img/quartos/executivo 2.jpg',
+            'img/quartos/casal MAX-VIEW.jpg',
+            'img/quartos/twi1.jpg',
+            'img/quartos/executivo.jpg',
+          ],
+          features: ['Normal view', 'Cama normal', 'Área de trabalho', 'LCD', 'Mini-bar'],
+          description: 'Perfeito para viajantes de negócios, com espaço de trabalho dedicado e todas as comodidades modernas.'
+        },
+        {
+          id: 2,
+          name: 'Quarto Executivo Max Views',
+          price: '157.000 Kz/dia',
+          capacity: '2 pax',
+          image: 'img/quartos/QUARTO-MAX-VIEW-LOBITO-TURIMAR.jpg',
+          allImages: [
+            'img/quartos/QUARTO-MAX-VIEW-LOBITO-TURIMAR.jpg',
+            'img/quartos/executivo 3.jpg',
+            'img/quartos/twi1.jpg',
+          ],
+          features: ['Cama King-size', 'Secador elétrico', 'LCD', 'Mini-bar', 'Vista panorâmica'],
+          description: 'Luxo e conforto com vistas espetaculares da cidade e cama king-size premium.'
+        },
+        {
+          id: 3,
+          name: 'Quarto Casal Max Views',
+          price: '94.000 Kz/dia',
+          capacity: '2 pax',
+          image: 'img/quartos/CASAL-MAX-VIEW.jpg',
+          allImages: [
+            'img/quartos/CASAL-MAX-VIEW.jpg',
+            'img/quartos/casal 1.jpg',
+            'img/quartos/casal.jpg'
+          ],
+          features: ['Cama King-size', 'LCD', 'Mini-bar', 'Vista panorâmica'],
+          description: 'Romantismo e elegância com vistas deslumbrantes para momentos especiais.'
+        },
+        {
+          id: 4,
+          name: 'Quarto Duplo/Twin',
+          price: '76.000 Kz/dia',
+          capacity: '2 pax',
+          image: 'img/quartos/twin.jpg',
+          allImages: [
+            'img/quartos/twin.jpg',
+            'img/quartos/twi1.jpg',
+            'img/quartos/twin 1.jpg'
+          ],
+          features: ['Cama flex', 'LCD', 'Mini-bar'],
+          description: 'Versatilidade com opção de camas individuais ou casal, ideal para diferentes necessidades.'
+        },
+        {
+          id: 5,
+          name: 'Quarto Casal',
+          price: '76.000 Kz/dia',
+          capacity: '2 pax',
+          image: 'img/quartos/casal.jpg',
+          allImages: [
+            'img/quartos/casal.jpg',
+            'img/quartos/casal 1.jpg',
+          ],
+          features: ['Cama flex', 'LCD', 'Mini-bar'],
+          description: 'Conforto acessível sem comprometer a qualidade e as comodidades essenciais.'
+        },
+        {
+          id: 6,
+          name: 'Apartamento T1',
+          price: '177.000 Kz/dia',
+          capacity: '2 pax',
+          image: 'img/quartos/apartamento.jpg',
+          allImages: [
+            'img/quartos/apartamento.jpg',
+            'img/quartos/apartamento 1.jpg',
+            'img/quartos/IMG_0819-scaled.jpg',
+            'img/quartos/IMG_0823-scaled.jpg'
+          ],
+          features: ['Cama King-size', 'Banheira', 'Secador elétrico', 'LCD', 'Mini-bar', 'Sala separada'],
+          description: 'A experiência premium definitiva com sala separada, banheira de hidromassagem e máximo luxo.'
+        }
+      ];
+
+      // Restaurant Images Data
+      const restaurantImages = [
+        'img/galeria/restaurante.jpg',
+        'img/galeria/rest.jpg',
+        'img/galeria/gale.jpg',
+        'img/galeria/prato 1.jpg',
+      ];
+
+      // Header Scroll Effect
+      const header = document.getElementById('header');
+      window.addEventListener('scroll', () => {
+        if (window.pageYOffset > 50) {
+          header.classList.add('glass-effect', 'shadow-lg');
+        } else {
+          header.classList.remove('glass-effect', 'shadow-lg');
+        }
+      });
+
+      // Mobile Menu
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const mobileComodidadesBtn = document.getElementById('mobile-comodidades-btn');
+      const mobileComodidadesMenu = document.getElementById('mobile-comodidades-menu');
+
+      mobileMenuBtn?.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+
+      mobileComodidadesBtn?.addEventListener('click', () => {
+        mobileComodidadesMenu.classList.toggle('hidden');
+        const arrow = mobileComodidadesBtn.querySelector('svg');
+        arrow.classList.toggle('rotate-180');
+      });
+
+      document.querySelectorAll('#mobile-menu a').forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+        });
+      });
+
+      // Rooms Carousel
+      let currentRoomIndex = 0;
+      const roomsTrack = document.getElementById('rooms-track');
+      const roomsPrev = document.getElementById('rooms-prev');
+      const roomsNext = document.getElementById('rooms-next');
+
+      function createRoomCard(room) {
+        return `
+          <div class="flex-shrink-0 w-full md:w-1/2 lg:w-1/3 px-4">
+            <div class="bg-white rounded-2xl shadow-soft overflow-hidden hover:shadow-hover transition-all duration-300 h-full flex flex-col">
+              <div class="relative h-64 overflow-hidden group cursor-pointer" data-room-id="${room.id}">
+                <img src="${room.image}" alt="${room.name}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                <div class="absolute inset-0 bg-gradient-to-t from-dark/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                  <button class="bg-white text-dark px-6 py-2 rounded-full font-semibold transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                    Ver Detalhes
+                  </button>
+                </div>
+              </div>
+              <div class="p-6 flex flex-col flex-grow">
+                <div class="flex items-start justify-between mb-4">
+                  <div>
+                    <h3 class="text-xl font-bold text-dark mb-2">${room.name}</h3>
+                    <p class="text-gray-600">${room.capacity}</p>
+                  </div>
+                  <div class="text-right flex-shrink-0">
+                    <p class="text-xl font-bold text-primary">${room.price}</p>
+                  </div>
+                </div>
+                <div class="flex flex-wrap gap-2 mb-4">
+                  ${room.features.map(feature => `<span class="text-xs bg-light px-3 py-1 rounded-full text-gray-700">${feature}</span>`).join('')}
+                </div>
+                <button class="w-full mt-auto bg-primary hover:bg-primary-dark text-white font-semibold py-3 rounded-lg transition-all duration-300 open-reservation-btn">
+                  Reservar
+                </button>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      function renderRooms() {
+        if (!roomsTrack) return;
+        roomsTrack.innerHTML = rooms.map(room => createRoomCard(room)).join('');
+        
+        document.querySelectorAll('[data-room-id]').forEach(element => {
+          element.addEventListener('click', () => {
+            const roomId = parseInt(element.getAttribute('data-room-id'));
+            openRoomModal(roomId);
+          });
+        });
+        
+        document.querySelectorAll('.open-reservation-btn').forEach(btn => {
+          btn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            openReservationModal();
+          });
+        });
+      }
+
+      function updateRoomsCarousel() {
+        if (!roomsTrack) return;
+        const slidesPerView = window.innerWidth < 768 ? 1 : (window.innerWidth < 1024 ? 2 : 3);
+        const cardWidthInViewportPercent = 100 / slidesPerView;
+        roomsTrack.style.transform = `translateX(-${currentRoomIndex * cardWidthInViewportPercent}%)`;
+      }
+
+      roomsPrev?.addEventListener('click', () => {
+        const slidesPerView = window.innerWidth < 768 ? 1 : (window.innerWidth < 1024 ? 2 : 3);
+        const maxSlideIndex = Math.max(0, rooms.length - slidesPerView);
+        currentRoomIndex = Math.max(0, currentRoomIndex - 1);
+        updateRoomsCarousel();
+      });
+
+      roomsNext?.addEventListener('click', () => {
+        const slidesPerView = window.innerWidth < 768 ? 1 : (window.innerWidth < 1024 ? 2 : 3);
+        const maxSlideIndex = Math.max(0, rooms.length - slidesPerView);
+        currentRoomIndex = Math.min(maxSlideIndex, currentRoomIndex + 1);
+        updateRoomsCarousel();
+      });
+      
+      window.addEventListener('resize', () => {
+        renderRooms();
+        updateRoomsCarousel();
+      });
+
+
+      // Restaurant Carousel
+      let currentRestaurantIndex = 0;
+      const restaurantCarousel = document.querySelector('.restaurant-carousel');
+
+      function createRestaurantCarousel() {
+        if (!restaurantCarousel) return;
+        restaurantCarousel.innerHTML = `<img src="${restaurantImages[0]}" alt="Restaurante" class="w-full h-full object-cover transition-opacity duration-1000">`;
+        
+        setInterval(() => {
+          currentRestaurantIndex = (currentRestaurantIndex + 1) % restaurantImages.length;
+          const img = restaurantCarousel.querySelector('img');
+          img.style.opacity = '0';
+          
+          setTimeout(() => {
+            img.src = restaurantImages[currentRestaurantIndex];
+            img.style.opacity = '1';
+          }, 500);
+        }, 3000);
+      }
+
+      // Modals
+      const reservationModal = document.getElementById('reservation-modal');
+      const roomModal = document.getElementById('room-modal');
+      const galleryModal = document.getElementById('gallery-modal');
+
+      function openModal(modal) {
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeModal(modal) {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+        document.body.style.overflow = '';
+      }
+      
+      function openReservationModal() { openModal(reservationModal); }
+      function closeReservationModal() { closeModal(reservationModal); }
+      function closeRoomModal() { closeModal(roomModal); }
+      function closeGalleryModal() { closeModal(galleryModal); }
+
+      // Global variables for the room modal carousel
+      let currentRoomModalImageIndex = 0;
+      let currentRoomModalImages = [];
+
+      function openRoomModal(roomId) {
+        const room = rooms.find(r => r.id === roomId);
+        if (!room) return;
+        
+        currentRoomModalImageIndex = 0;
+        currentRoomModalImages = room.allImages || [room.image]; // Use allImages or fallback to single image
+
+        document.getElementById('room-modal-title').textContent = room.name;
+        const roomModalContent = document.getElementById('room-modal-content');
+        roomModalContent.innerHTML = `
+          <div class="relative h-80 md:h-96 overflow-hidden rounded-xl mb-6">
+            <img id="room-modal-main-image" src="${currentRoomModalImages[currentRoomModalImageIndex]}" alt="${room.name}" class="w-full h-full object-cover transition-opacity duration-300">
+            ${currentRoomModalImages.length > 1 ? `
+            <button id="room-carousel-prev" class="absolute left-4 top-1/2 -translate-y-1/2 bg-white/70 hover:bg-white p-2 rounded-full shadow-md text-dark">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+            </button>
+            <button id="room-carousel-next" class="absolute right-4 top-1/2 -translate-y-1/2 bg-white/70 hover:bg-white p-2 rounded-full shadow-md text-dark">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </button>
+            ` : ''}
+          </div>
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="text-gray-600">Capacidade:</span>
+              <span class="font-semibold">${room.capacity}</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="text-gray-600">Preço:</span>
+              <span class="text-2xl font-bold text-primary">${room.price}</span>
+            </div>
+            <div>
+              <h4 class="font-semibold mb-2">Descrição:</h4>
+              <p class="text-gray-600">${room.description}</p>
+            </div>
+            <div>
+              <h4 class="font-semibold mb-2">Características:</h4>
+              <ul class="grid grid-cols-2 gap-2">
+                ${room.features.map(feature => `
+                  <li class="flex items-center gap-2 text-gray-600">
+                    <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                    ${feature}
+                  </li>`).join('')}
+              </ul>
+            </div>
+            <button class="w-full bg-primary hover:bg-primary-dark text-white font-semibold py-3 rounded-lg transition-all duration-300 open-reservation-from-room">
+              Reservar Este Quarto
+            </button>
+          </div>
+        `;
+        
+        openModal(roomModal);
+
+        if (currentRoomModalImages.length > 1) {
+          document.getElementById('room-carousel-prev').addEventListener('click', () => {
+            currentRoomModalImageIndex = (currentRoomModalImageIndex - 1 + currentRoomModalImages.length) % currentRoomModalImages.length;
+            document.getElementById('room-modal-main-image').src = currentRoomModalImages[currentRoomModalImageIndex];
+          });
+
+          document.getElementById('room-carousel-next').addEventListener('click', () => {
+            currentRoomModalImageIndex = (currentRoomModalImageIndex + 1) % currentRoomModalImages.length;
+            document.getElementById('room-modal-main-image').src = currentRoomModalImages[currentRoomModalImageIndex];
+          });
+        }
+        
+        document.querySelector('.open-reservation-from-room')?.addEventListener('click', () => {
+          closeRoomModal();
+          openReservationModal();
+        });
+      }
+
+      document.getElementById('btn-reservar-hero')?.addEventListener('click', openReservationModal);
+      document.getElementById('close-reservation-modal')?.addEventListener('click', closeReservationModal);
+      document.getElementById('close-room-modal')?.addEventListener('click', closeRoomModal);
+      document.getElementById('close-gallery-modal')?.addEventListener('click', closeGalleryModal);
+
+      [reservationModal, roomModal, galleryModal].forEach(modal => {
+        modal?.addEventListener('click', (e) => { if (e.target === modal) closeModal(modal); });
+      });
+
+      document.querySelectorAll('.gallery-item').forEach(item => {
+        item.addEventListener('click', () => {
+          const img = item.querySelector('img');
+          document.getElementById('gallery-modal-image').src = img.src.replace('w=600', 'w=1200');
+          openModal(galleryModal);
+        });
+      });
+
+      // Forms
+      document.getElementById('reservation-form')?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const formData = new FormData(e.target);
+        
+        let message = `* Nova Reserva - Hotel Turimar*\n\n`;
+        message += `*Nome/Empresa:* ${formData.get('nome')}\n`;
+        message += `*Email:* ${formData.get('email')}\n`;
+        message += `*Telefone:* ${formData.get('telefone')}\n`;
+        message += `*Nacionalidade:* ${formData.get('nacionalidade')}\n`;
+        message += `*Check-in:* ${formData.get('check-in')}\n`;
+        message += `*Noites:* ${formData.get('noites')}\n`;
+        message += `*Hóspedes:* ${formData.get('adultos')} adultos, ${formData.get('crianças')} crianças, ${formData.get('adolescentes')} adolescentes\n`;
+        
+        const servicos = formData.getAll('servicos').join(', ');
+        if (servicos) message += `*Serviços Adicionais:* ${servicos}\n`;
+        
+        const gourmet = formData.getAll('gourmet').join(', ');
+        if (gourmet) message += `*Opções Gourmet:* ${gourmet}\n`;
+        
+        const info = formData.get('info');
+        if (info) message += `*Informações Adicionais:* ${info}\n`;
+        
+        const whatsappUrl = `https://wa.me/244945566075?text=${encodeURIComponent(message)}`;
+        window.open(whatsappUrl, '_blank');
+        
+        closeReservationModal();
+        e.target.reset();
+      });
+
+      document.getElementById('contact-form')?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const formData = new FormData(e.target);
+        const categoriaValue = formData.get('categoria');
+        
+        const categoriaLabels = {
+          'reclamacoes': 'Reclamações',
+          'duvidas': 'Dúvidas',
+          'reserva': 'Questões de Reserva',
+          'outros': 'Outros Assuntos'
+        };
+        
+        let message = `*💬 Novo Contacto - Hotel Turimar*\n\n`;
+        message += `*Nome/Empresa:* ${formData.get('nome-ou-empresa')}\n`;
+        message += `*Email:* ${formData.get('email')}\n`;
+        message += `*Telefone:* ${formData.get('telefone')}\n`;
+        message += `*Categoria:* ${categoriaLabels[categoriaValue] || categoriaValue}\n`;
+        message += `*Mensagem:*\n${formData.get('mensagem')}`;
+        
+        const whatsappUrl = `https://wa.me/244945566075?text=${encodeURIComponent(message)}`;
+        window.open(whatsappUrl, '_blank');
+        
+        e.target.reset();
+        alert('Obrigado pelo seu contacto! Será redirecionado para o WhatsApp para enviar a sua mensagem.');
+      });
+
+      // Initialize
+      renderRooms();
+      updateRoomsCarousel();
+      // startAutoplay(); // No longer needed if autoplay is handled within specific carousel functions
+      createRestaurantCarousel();
+
+      // Intersection Observer for animations
+      const observerOptions = { threshold: 0.1, rootMargin: '0px 0px -50px 0px' };
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.remove('opacity-0');
+            entry.target.classList.add('animate-fade-in');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, observerOptions);
+
+      document.querySelectorAll('section > .container').forEach(section => {
+        section.classList.add('opacity-0');
+        observer.observe(section);
+      });
+    });
+  </script>
+</body>
+</html>
